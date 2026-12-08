@@ -1,0 +1,6 @@
+{
+  "name": "jobmouse",
+  "directory": "",
+  "resourceOnly": false,
+  "hmd_presence": ["*.*"]
+}
